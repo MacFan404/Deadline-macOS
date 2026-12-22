@@ -19,3 +19,5 @@ Installation & First-Time Setup
 	• Open System Settings > Privacy & Security, scroll down to the Security section, and click Open Anyway next to Deadline was blocked from use because it is not from an identified developer.
 	• Enter your Mac password (or Touch ID) and click Open to confirm.
 4. Control the lines from the Display (🖥) icon in the top-right macOS menu bar.
+
+<img width="269" height="293" alt="Screenshot 2026-12-22 at 9 28 18 AM" src="https://github.com/user-attachments/assets/e5a6b8d1-cb74-4abe-93b1-b3ecce7e47a3" />
