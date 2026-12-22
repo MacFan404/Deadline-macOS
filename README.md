@@ -28,4 +28,5 @@ Because this independent build is not notarized with a paid Apple Developer cert
 **Feedback & Bug Reports**
 
 Found a bug or have a feature idea? Open an issue on the Issues tab.
+
 Copyright © 2026 CodeSpark Studios. All rights reserved. Binary free for personal use.
