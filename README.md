@@ -44,3 +44,6 @@ Because this independent build is not notarized with a paid Apple Developer cert
 Found a bug or have a feature idea? Open an issue on the Issues tab.
 
 Copyright © 2026 CodeSpark Studios. All rights reserved. Binary free for personal use.
+
+<img width="266" height="290" alt="Screenshot 2026-12-22 at 5 44 20 PM" src="https://github.com/user-attachments/assets/3d1adf3d-2370-404d-83ae-03132e3b73f8" />
+
