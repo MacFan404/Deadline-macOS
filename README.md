@@ -1,23 +1,31 @@
-Deadline
+**Deadline for macOS**
 
-A lightweight, native macOS menu bar utility that simulates realistic hardware OLED vertical display defects across your screen—rendering on top of the mouse cursor while remaining invisible in screenshots.
+Official release hub for Deadline — a native Swift menu bar utility that renders realistic OLED vertical display lines across your screen. It sits above your mouse cursor while staying click-through and invisible in screen captures.
 
-Features
+**Download & Verification**
 
-• Stealth Menu Bar Controls: Lives in the top-right menu bar with a one-click Hide Dock Icon toggle so it stays out of the Dock and Cmd + Tab switcher.
-• Above-Cursor & Click-Through: Renders above the cursor layer while letting all clicks, scrolls, and drags pass straight through to windows underneath.
-• Screenshot Invisible: Does not appear in macOS screenshots or screen recordings.
-• Multi-Line Support: Click + to add multiple independent vertical lines with custom horizontal position (X), pixel thickness (1–12 px), and colors (Green, Magenta, Cyan, White).
-• Loose-Cable Flicker: Instant micro-jitter simulating a loose display flex cable.
+• Latest Installer: Download Deadline.dmg (2.47 MB) from the Releases page.
+• Malware Scan: View clean VirusTotal report (0/56 security vendors flagged)
+• SHA-256 Checksum: d54a56eef587d14e5616d15c546eb2157c5c9cf883c0d155996f56cecfcee416
+• System Requirements: macOS 13.5 (Ventura) or later (Apple Silicon & Intel).
 
-Installation & First-Time Setup
+**Key Features**
 
-1. Download Deadline.dmg from the Releases page and double-click to mount it.
-2. Drag Deadline.app into your Applications folder.
-3. Because the app is not notarized with a paid Apple Developer ID, macOS Gatekeeper will block it on the first launch:
-	• Try opening Deadline.app once from Applications, then click Done or Cancel on the pop-up warning.
-	• Open System Settings > Privacy & Security, scroll down to the Security section, and click Open Anyway next to Deadline was blocked from use because it is not from an identified developer.
-	• Enter your Mac password (or Touch ID) and click Open to confirm.
-4. Control the lines from the Display (🖥) icon in the top-right macOS menu bar.
+• Above-Cursor Overlay: Stays pinned above the cursor layer without blocking clicks, drags, or keyboard shortcuts.
+• Hidden from Captures: Automatically excluded from macOS screenshots and screen recordings.
+• Custom Line Controls: Add multiple vertical lines and adjust horizontal position, width (1–12 px), and color presets (Green, Magenta, Cyan, White).
+• Loose-Cable Flicker: Toggle realistic micro-jitter to mimic a failing display ribbon.
+• Stealth Menu Bar Mode: Hide the Dock and Cmd + Tab icon with one click while keeping controls in your top menu bar.
 
-<img width="269" height="293" alt="Screenshot 2026-12-22 at 9 28 18 AM" src="https://github.com/user-attachments/assets/e5a6b8d1-cb74-4abe-93b1-b3ecce7e47a3" />
+**First-Time Setup (Gatekeeper)**
+
+Because this independent build is not notarized with a paid Apple Developer certificate, macOS will ask for confirmation on first launch:
+1. Open Deadline.dmg and drag Deadline into your Applications folder.
+2. Double-click Deadline in Applications, then click Done or Cancel on the security prompt.
+3. Open System Settings > Privacy & Security, scroll down to Security, and click Open Anyway next to the Deadline notice.
+4. Authenticate with Touch ID or your Mac password, then look for the display icon in your top-right menu bar.
+
+**Feedback & Bug Reports**
+
+Found a bug or have a feature idea? Open an issue on the Issues tab.
+Copyright © 2026 CodeSpark Studios. All rights reserved. Binary free for personal use.
